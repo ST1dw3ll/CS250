@@ -5,3 +5,16 @@ git commit -m "first commit"
 git branch -M main
 git remote add origin https://github.com/ST1dw3ll/CS250.git
 git push -u origin main
+
+CS 250 Portfolio Reflection
+How do I interpret user needs and implement them into a program? How does creating user stories help with this?
+
+I interpret user needs by communicating with stakeholders, asking questions, and identifying the features that provide the most value to the user. User stories help organize these needs into clear, understandable requirements from the user's perspective. They keep the development team focused on solving real problems instead of simply implementing technical features. Throughout this course, creating user stories helped prioritize work, estimate effort, and ensure that each sprint delivered meaningful functionality.
+
+How do I approach developing programs? What Agile processes do I hope to incorporate into my future development work?
+
+I approach software development by breaking large projects into smaller, manageable tasks that can be completed and tested incrementally. Agile has shown me the value of continuous feedback, collaboration, and adapting to changing requirements. In future projects, I hope to continue using sprint planning, daily stand-up meetings, sprint reviews, retrospectives, and maintaining a prioritized product backlog. These practices help keep projects organized while allowing teams to respond quickly to new information and user feedback.
+
+What does it mean to be a good team member in software development?
+
+Being a good team member means communicating openly, collaborating with others, and taking responsibility for assigned work while supporting the success of the entire team. It also means being willing to accept feedback, help teammates when needed, and continuously improve through reflection. During this course, I learned that successful software development depends not only on technical skills but also on teamwork, trust, and a shared commitment to delivering value to users.
